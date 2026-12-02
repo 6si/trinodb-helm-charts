@@ -1,0 +1,6 @@
+{
+  "ciImage": {
+    "repository": "{{.Name}}",
+    "tag": "{{.Tag}}"
+  }
+}
